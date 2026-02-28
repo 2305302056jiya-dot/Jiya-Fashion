@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | JIYA FASHION</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="scrolled">
+        <div class="container nav-content">
+            <div class="logo">JIYA FASHION</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="testimonials.html" class="active">Testimonials</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="cart-toggle">Cart (0)</a>
+            </nav>
+            <div class="mobile-toggle">☰</div>
+        </div>
+    </header>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span id="cart-close" style="cursor:pointer; font-size: 24px;">&times;</span>
+        </div>
+        <div class="cart-items">
+            <p style="color: var(--text-muted); text-align: center; margin-top: 50px;">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <span>Total</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-img"></div>
+            <div class="modal-content">
+                <h2 id="modal-title">Product Name</h2>
+                <p id="modal-price" class="price">$0.00</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="testimonial-hero section" style="background: var(--primary);">
+            <div class="container text-center fade-up">
+                <span class="subtitle" style="color: var(--secondary);">Voices</span>
+                <h1 style="color: var(--secondary);">Kind Words from Our Community</h1>
+            </div>
+        </section>
+
+        <section class="testimonials-grid-section section">
+            <div class="container">
+                <div class="testimonials-grid">
+                    <div class="testimonial-item fade-up">
+                        <div class="quote-icon">“</div>
+                        <p class="quote">The quality of the linen is unparalleled. It feels like wearing a second skin
+                            that breathes and moves with you perfectly. JIYA FASHION has redefined my wardrobe staples.
+                        </p>
+                        <div class="author">
+                            <span class="name">Elena R.</span>
+                            <span class="role">Creative Director</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-up">
+                        <div class="quote-icon">“</div>
+                        <p class="quote">I love the earth-toned palette. It's so hard to find neutral clothing that
+                            doesn't feel boring. These pieces are works of art in themselves.</p>
+                        <div class="author">
+                            <span class="name">Marcus Thorne</span>
+                            <span class="role">Architect</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-up">
+                        <div class="quote-icon">“</div>
+                        <p class="quote">Ethical fashion that actually looks luxury. I've been looking for organic
+                            fabrics that don't compromise on style, and I've finally found it here.</p>
+                        <div class="author">
+                            <span class="name">Sarah Jenkins</span>
+                            <span class="role">Environmentalist</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-up">
+                        <div class="quote-icon">“</div>
+                        <p class="quote">Every piece I've bought from JIYA FASHION feels intentional. The craftsmanship
+                            is evident in every stitch and seam. Truly timeless.</p>
+                        <div class="author">
+                            <span class="name">David L.</span>
+                            <span class="role">Minimalist Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">JIYA FASHION</div>
+                    <p>Natural elegance for every day.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="testimonials.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> JIYA FASHION. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <style>
+        .subtitle {
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 60px;
+        }
+
+        .testimonial-item {
+            padding: 40px;
+            background: var(--white);
+            border: 1px solid var(--primary);
+            position: relative;
+        }
+
+        .quote-icon {
+            font-family: var(--font-serif);
+            font-size: 80px;
+            line-height: 1;
+            color: var(--primary);
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            opacity: 0.5;
+        }
+
+        .quote {
+            font-size: 18px;
+            font-style: italic;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+            color: var(--text-main);
+        }
+
+        .author .name {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: 20px;
+            color: var(--secondary);
+        }
+
+        .author .role {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+        }
+
+        @media (max-width: 768px) {
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+
+</html>

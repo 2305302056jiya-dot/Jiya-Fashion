@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JIYA FASHION | Natural & Organic Style</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-content">
+            <div class="logo">JIYA FASHION</div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="cart-toggle">Cart (0)</a>
+            </nav>
+            <div class="mobile-toggle">☰</div>
+        </div>
+    </header>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span id="cart-close" style="cursor:pointer; font-size: 24px;">&times;</span>
+        </div>
+        <div class="cart-items">
+            <p style="color: var(--text-muted); text-align: center; margin-top: 50px;">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <span>Total</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-img"></div>
+            <div class="modal-content">
+                <h2 id="modal-title">Product Name</h2>
+                <p id="modal-price" class="price">$0.00</p>
+                <p style="margin: 20px 0; color: var(--text-muted);">Crafted from premium organic fibers, this piece
+                    embodies our commitment to natural elegance and sustainable fashion.</p>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text fade-up">
+                    <h1>Organic Essence, <br>Timeless Elegance.</h1>
+                    <p>Discover the beauty of natural fabrics and neutral tones curated for the modern wardrobe.</p>
+                    <a href="products.html" class="btn-primary">Shop Collection</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section class="featured section">
+            <div class="container">
+                <h2 class="section-title fade-up">Seasonal Highlights</h2>
+                <div class="featured-grid">
+                    <div class="feature-item fade-up">
+                        <div class="product-card">
+                            <div class="product-img" style="background-image: url('linen_item.png'); height: 400px;">
+                            </div>
+                            <h3>The Linen Edit</h3>
+                            <p class="price">$120.00</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-up">
+                        <div class="product-card">
+                            <div class="product-img" style="background-image: url('trousers_item.png'); height: 400px;">
+                            </div>
+                            <h3>The Essential Trouser</h3>
+                            <p class="price">$150.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="philosophy section" style="background: var(--secondary); color: var(--white);">
+            <div class="container fade-up">
+                <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+                    <h2 style="margin-bottom: 30px;">Our Philosophy</h2>
+                    <p style="font-size: 18px; font-style: italic;">"Fashion shouldn't just look good; it should feel
+                        like nature intended. We believe in slow fashion, natural fibers, and the power of a neutral
+                        palette."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">JIYA FASHION</div>
+                    <p>Natural elegance for every day.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="testimonials.html">Reviews</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> JIYA FASHION. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <style>
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('jiya_fashion_hero_placeholder_1772171841735.png') no-repeat center center/cover;
+            color: var(--white);
+            margin-top: -85px;
+        }
+
+        .hero-text h1 {
+            font-size: 80px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 2px;
+            background: var(--accent);
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .feature-item h3 {
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+
+        .feature-item p {
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 48px;
+            }
+
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+
+</html>

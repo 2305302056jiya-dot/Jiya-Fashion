@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | JIYA FASHION</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="scrolled">
+        <div class="container nav-content">
+            <div class="logo">JIYA FASHION</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="cart-toggle">Cart (0)</a>
+            </nav>
+            <div class="mobile-toggle">☰</div>
+        </div>
+    </header>
+
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span id="cart-close" style="cursor:pointer; font-size: 24px;">&times;</span>
+        </div>
+        <div class="cart-items">
+            <p style="color: var(--text-muted); text-align: center; margin-top: 50px;">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <span>Total</span>
+                <span>$0.00</span>
+            </div>
+            <button class="btn-primary" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-img"></div>
+            <div class="modal-content">
+                <h2 id="modal-title">Product Name</h2>
+                <p id="modal-price" class="price">$0.00</p>
+                <p style="margin: 20px 0; color: var(--text-muted);">Crafted from premium organic fibers, this piece
+                    embodies our commitment to natural elegance and sustainable fashion.</p>
+                <div style="margin-bottom: 30px;">
+                    <label style="display: block; font-size: 12px; margin-bottom: 10px;">Size</label>
+                    <select style="width: 100%; padding: 10px; border: 1px solid var(--primary);">
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                </div>
+                <button class="btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="products-header section">
+            <div class="container text-center fade-up">
+                <h1>Our Collections</h1>
+                <p>Meticulously crafted from Earth's finest fibers.</p>
+                <div class="filter-bar">
+                    <button class="active">All</button>
+                    <button>Linen</button>
+                    <button>Cotton</button>
+                    <button>Silk</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-grid-section section">
+            <div class="container">
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img" style="background-image: url('linen_item.png');">
+                            <span>New</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Sand Dune Linen Tunic</h3>
+                            <p class="price">$120.00</p>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img" style="background-image: url('silk_item.png');">
+                        </div>
+                        <div class="product-info">
+                            <h3>Earth Tone Silk Scarf</h3>
+                            <p class="price">$85.00</p>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img" style="background-image: url('trousers_item.png');">
+                        </div>
+                        <div class="product-info">
+                            <h3>Linen Cloud Trousers</h3>
+                            <p class="price">$150.00</p>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img" style="background-image: url('cotton_item.png');">
+                        </div>
+                        <div class="product-info">
+                            <h3>Deep Umber Cotton Dress</h3>
+                            <p class="price">$190.00</p>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img" style="background-image: url('jacket_item.png');">
+                        </div>
+                        <div class="product-info">
+                            <h3>Natural Hemp Jacket</h3>
+                            <p class="price">$210.00</p>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-card fade-up">
+                        <div class="product-img"
+                            style="background-image: url('trousers_item.png'); filter: sepia(0.5) brightness(0.9);">
+                        </div>
+                        <div class="product-info">
+                            <h3>Muted Bronze Knitwear</h3>
+                            <p class="price">$140.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">JIYA FASHION</div>
+                    <p>Natural elegance for every day.</p>
+                </div>
+                <!-- Standard footer links -->
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="testimonials.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> JIYA FASHION. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <style>
+        .text-center {
+            text-align: center;
+        }
+
+        .products-header h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .filter-bar {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .filter-bar button {
+            padding: 8px 24px;
+            border: 1px solid var(--primary);
+            border-radius: 50px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .filter-bar button.active {
+            background: var(--secondary);
+            color: var(--white);
+            border-color: var(--secondary);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+
+        .product-img {
+            height: 450px;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-img span {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--white);
+            padding: 5px 15px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .product-info h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .product-card:hover .product-img {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</body>
+
+</html>
